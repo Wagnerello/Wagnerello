@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:2563eb&height=180&section=header&text=Wagner%20Magalh%C3%A3es&fontSize=42&fontColor=ffffff&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:2563eb&height=200&section=header&text=Analista%20de%20Sistemas%20%7C%20GenAI&fontSize=34&desc=Arquitetura%20•%20Processos%20•%20Prototipação%20Ágil&descSize=18&fontColor=ffffff&descAlignY=68&animation=fadeIn" />
 
 Analista de Sistemas com foco em processos, arquitetura e prototipação ágil, explorando o desenvolvimento de soluções impulsionadas por Inteligência Artificial Generativa (GenAI). Aqui documento projetos, automações e arquiteturas de software.
 
