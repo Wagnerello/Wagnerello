@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 160" width="100%" height="160">
+  <defs>
+    <linearGradient id="animatedGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155">
+        <animate attributeName="stop-color" values="#334155; #0284c7; #1e293b; #334155" dur="7s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="50%" stop-color="#0284c7">
+        <animate attributeName="stop-color" values="#0284c7; #0369a1; #38bdf8; #0284c7" dur="7s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#090d16">
+        <animate attributeName="stop-color" values="#090d16; #0f172a; #020617; #090d16" dur="7s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+    
+    <!-- Malha geométrica sutil no fundo -->
+    <pattern id="techGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="rgba(255, 255, 255, 0.05)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Fundo com gradiente animado Titanium & Arctic Slate -->
+  <rect width="100%" height="100%" rx="8" fill="url(#animatedGrad)" />
+  <rect width="100%" height="100%" rx="8" fill="url(#techGrid)" />
+  
+  <!-- Borda sutil de vidro -->
+  <rect x="0.5" y="0.5" width="849" height="159" rx="7.5" fill="none" stroke="rgba(255, 255, 255, 0.15)" stroke-width="1"/>
+
+  <!-- Tipografia do Banner -->
+  <text x="50%" y="46%" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="-0.5">
+    Analista de Sistemas | GenAI
+  </text>
+  
+  <text x="50%" y="70%" text-anchor="middle" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="500" letter-spacing="0.3" opacity="0.95">
+    Processos • Prototipação Ágil • Automação
+  </text>
+</svg>
