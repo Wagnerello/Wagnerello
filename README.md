@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=8b5cf6&height=180&section=header&text=Wagner%20Magalh%C3%A3es&fontSize=42&fontColor=ffffff&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,100:2563eb&height=180&section=header&text=Wagner%20Magalh%C3%A3es&fontSize=42&fontColor=ffffff&animation=fadeIn" />
 
 Analista de Sistemas com foco em processos, arquitetura e prototipação ágil, explorando o desenvolvimento de soluções impulsionadas por Inteligência Artificial Generativa (GenAI). Aqui documento projetos, automações e arquiteturas de software.
 
@@ -13,7 +13,7 @@ Analista de Sistemas com foco em processos, arquitetura e prototipação ágil, 
 [![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com)
 [![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)](https://firebase.google.com)
 [![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com)
-[![Antigravity](https://img.shields.io/badge/Google%20Antigravity-8B5CF6?style=for-the-badge&logo=google&logoColor=white)](#)
+[![Antigravity](https://img.shields.io/badge/Google%20Antigravity-0284C7?style=for-the-badge&logo=google&logoColor=white)](#)
 
 ### 🌐 Conecte-se comigo
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wagner-teixeira-magalh%C3%A3es-da-silva-909886169/)
