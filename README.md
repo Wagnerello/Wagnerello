@@ -2,6 +2,20 @@
 
 Analista de Sistemas com foco em processos, arquitetura e prototipação ágil, explorando o desenvolvimento de soluções impulsionadas por Inteligência Artificial Generativa (GenAI). Aqui documento projetos, automações e arquiteturas de software.
 
+### 🚀 Projetos em Destaque
+
+#### 🔹 [kardia-health](https://github.com/Wagnerello/kardia-health)
+Aplicação voltada para a área da saúde e bem-estar, com foco em experiência do usuário, monitoramento e arquitetura moderna.
+- **Stack:** `TypeScript` • `React` • `Front-end`
+- 🔗 [Ver Repositório](https://github.com/Wagnerello/kardia-health)
+
+#### 🔹 [microdatasus](https://github.com/Wagnerello/microdatasus)
+Download e pré-processamento de dados abertos do DataSUS para análise e inteligência em saúde pública.
+- **Stack:** `R` • `Análise de Dados` • `Saúde Pública`
+- 🔗 [Ver Repositório](https://github.com/Wagnerello/microdatasus)
+
+---
+
 ### 🛠️ Tecnologias & Desenvolvimento
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=py,js,ts,r,postgres,mysql,docker,postman,vscode,git,github&perline=11" />
