@@ -1,16 +1,19 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=8b5cf6&height=180&section=header&text=Wagner%20Teixeira&fontSize=42&fontColor=ffffff&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=8b5cf6&height=180&section=header&text=Wagner%20Magalh%C3%A3es&fontSize=42&fontColor=ffffff&animation=fadeIn" />
 
-Analista de Sistemas com foco em processos, arquitetura e prototipação rápida, explorando o desenvolvimento de software impulsionado por Inteligência Artificial Generativa (GenAI). Aqui documento meus projetos, automações e soluções criadas nessa jornada.
+Analista de Sistemas com foco em processos, arquitetura e prototipação ágil, explorando o desenvolvimento de soluções impulsionadas por Inteligência Artificial Generativa (GenAI). Aqui documento projetos, automações e arquiteturas de software.
 
-### 🛠️ Tecnologias & Ferramentas
+### 🛠️ Tecnologias & Desenvolvimento
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=figma,firebase,vercel,jira,postman,vscode,git,github,py,js,ts,postgres&perline=12" />
+  <img src="https://skillicons.dev/icons?i=py,js,ts,r,postgres,mysql,docker,postman,vscode,git,github&perline=11" />
 </a>
 
-> **Foco & Ecossistema:** Análise de Sistemas • GenAI & Antigravity • Canva • Prototipação Ágil • Deploy & Cloud
-
-### 📊 Atividade no GitHub
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Wagnerello&bg_color=0d1117&color=e6edf3&line=8b5cf6&point=ffffff&area=true&hide_border=true" />
+### 🎨 Gestão, Design & Nuvem
+[![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)](https://www.atlassian.com/software/jira)
+[![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)](https://www.canva.com)
+[![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com)
+[![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)](https://firebase.google.com)
+[![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com)
+[![Antigravity](https://img.shields.io/badge/Google%20Antigravity-8B5CF6?style=for-the-badge&logo=google&logoColor=white)](#)
 
 ### 🌐 Conecte-se comigo
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wagner-teixeira-magalh%C3%A3es-da-silva-909886169/)
