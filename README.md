@@ -27,5 +27,12 @@ Download e pré-processamento de dados abertos do DataSUS para análise e inteli
 ### 📊 Contribuições em 3D
 <img src="./profile-3d-contrib/profile-arctic-slate.svg" alt="Gráfico 3D de contribuições de Wagnerello" width="100%" />
 
+### 🐍 Atividade em Movimento
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./snake/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./snake/github-snake.svg" />
+  <img alt="Animação Snake das contribuições de Wagnerello" src="./snake/github-snake-dark.svg" width="100%" />
+</picture>
+
 ### 🌐 Conexão
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wagner-teixeira-magalh%C3%A3es-da-silva-909886169/)

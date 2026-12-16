@@ -1,0 +1,40 @@
+name: Generate Snake Animation
+
+on:
+  schedule:
+    # Executa todos os dias às 06:15 UTC (03:15 BRT), após o gráfico 3D
+    - cron: "15 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    name: generate-snake-svg
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate Snake SVGs (Arctic Slate)
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.GH_PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+          outputs: |
+            snake/github-snake.svg?color_snake=#0284c7&color_dots=#e2e8f0,#bae6fd,#38bdf8,#0284c7,#0369a1
+            snake/github-snake-dark.svg?color_snake=#38bdf8&color_dots=#1e293b,#0c4a6e,#0369a1,#0284c7,#38bdf8
+
+      - name: Commit and push generated SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add snake/
+          if git diff --cached --quiet; then
+            echo "Sem alterações no gráfico Snake."
+          else
+            git commit -m "chore: atualiza animação snake de contribuições"
+            git pull --rebase origin main
+            git push
+          fi
