@@ -24,5 +24,8 @@ Download e pré-processamento de dados abertos do DataSUS para análise e inteli
 [![Scrum & Kanban](https://img.shields.io/badge/Scrum_%26_Kanban-0284C7?style=for-the-badge)](#)
 [![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)](https://www.canva.com)
 
+### 📊 Contribuições em 3D
+<img src="./profile-3d-contrib/profile-arctic-slate.svg" alt="Gráfico 3D de contribuições de Wagnerello" width="100%" />
+
 ### 🌐 Conexão
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wagner-teixeira-magalh%C3%A3es-da-silva-909886169/)

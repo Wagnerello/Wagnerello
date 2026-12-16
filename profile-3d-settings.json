@@ -1,0 +1,32 @@
+{
+  "type": "normal",
+  "fileName": "profile-arctic-slate.svg",
+  "backgroundColor": "#ffffff",
+  "foregroundColor": "#0f172a",
+  "strongColor": "#0284c7",
+  "weakColor": "#64748b",
+  "radarColor": "#0284c7",
+  "growingAnimation": true,
+  "contribColors": [
+    "#e2e8f0",
+    "#bae6fd",
+    "#38bdf8",
+    "#0284c7",
+    "#0369a1"
+  ],
+  "darkMode": {
+    "type": "normal",
+    "backgroundColor": "#0d1117",
+    "foregroundColor": "#e2e8f0",
+    "strongColor": "#38bdf8",
+    "weakColor": "#64748b",
+    "radarColor": "#38bdf8",
+    "contribColors": [
+      "#1e293b",
+      "#0c4a6e",
+      "#0369a1",
+      "#0284c7",
+      "#38bdf8"
+    ]
+  }
+}
