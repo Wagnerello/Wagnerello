@@ -1,4 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 160" width="100%" height="160">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 160" width="100%">
+  <style>
+    .reduced-motion-bg { opacity: 0; }
+    @media (prefers-reduced-motion: reduce) {
+      .reduced-motion-bg { opacity: 1; }
+    }
+  </style>
   <defs>
     <linearGradient id="animatedGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#334155">
@@ -20,6 +26,7 @@
 
   <!-- Fundo com gradiente animado Titanium & Arctic Slate -->
   <rect width="100%" height="100%" rx="8" fill="url(#animatedGrad)" />
+  <rect class="reduced-motion-bg" width="100%" height="100%" rx="8" fill="#0f172a" />
   <rect width="100%" height="100%" rx="8" fill="url(#techGrid)" />
   
   <!-- Borda sutil de vidro -->
